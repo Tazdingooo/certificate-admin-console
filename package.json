@@ -13,7 +13,8 @@
     "start": "node server/index.js",
     "serve": "node server/index.js",
     "gen:100k": "node scripts/generate-large.js",
-    "verify": "node scripts/verify.js"
+    "verify": "node scripts/verify.js",
+    "evidence": "node scripts/capture-evidence.js"
   },
   "dependencies": {
     "better-sqlite3": "^11.8.1",

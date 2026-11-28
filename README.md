@@ -195,11 +195,17 @@ completes well under 60 seconds while list requests keep succeeding.
 ## Verification
 
 ```bash
-npm run verify      # A1–A7 acceptance assertions
+npm run verify      # A1–A7 acceptance assertions (temp DB, ephemeral port)
+npm run evidence    # real-request transcripts for A1-A7 -> ai/sessions/acceptance-evidence/
 npm run build       # frontend production build
 npm run seed        # (re)seed demo data; idempotent
 npm start           # server only
 ```
+
+The acceptance-evidence pack (`ai/sessions/acceptance-evidence/`) was generated
+by `npm run evidence` against the real running app. It contains one raw
+request/response transcript per scenario (A1–A7), DB state checks, and a
+PASS/FAIL verdict against the brief — all scenarios currently PASS.
 
 ## Known defects / unfinished work
 
