@@ -1,0 +1,28 @@
+{
+  "name": "certificate-admin-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-tenant certificate admin console (Ocean AI Labs technical assessment)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "seed": "node server/seed.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "serve": "node server/index.js",
+    "gen:100k": "node scripts/generate-large.js",
+    "verify": "node scripts/verify.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
