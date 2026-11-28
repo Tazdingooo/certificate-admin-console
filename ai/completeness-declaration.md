@@ -29,12 +29,10 @@ and responses, DB state checks, commands, errors, timestamps) is captured by
 `ai/sessions/acceptance-evidence/` (one transcript per acceptance scenario,
 A1–A7, each with PASS/FAIL verdicts). `npm run evidence` regenerates it.
 
-Section 6 status: `written-answers.md` contains a **blank placeholder** with
-the three question prompts copied verbatim from the brief. It has **not** yet
-been completed. Per §6 it must be completed by the candidate alone, without
-AI assistance — no AI tool drafted, outlined, summarized, translated,
-rephrased, proofread, or improved any answer there. This declaration will be
-updated once Section 6 is finished.
+Section 6 status: `written-answers.md` has been completed by the candidate in
+their own words (all three answers present). Per §6 it was completed without AI
+assistance — no AI tool drafted, outlined, summarized, translated, rephrased,
+proofread, or improved any answer there.
 
 Credentials: no credentials or private third-party data are present in this
 repository; any that appeared in AI interactions must be replaced with
