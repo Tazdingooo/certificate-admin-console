@@ -1,0 +1,2 @@
+session_id,tool,model,started_at,ended_at,export_file,purpose,related_commits
+cursor-session-2026-11-28-build,Cursor,grok-4.7,2026-11-28T16:53:00Z,,ai/sessions/,Planned and built the certificate admin console MVP (Node/Express/SQLite + React),data model+seed+API; frontend UI; scripts+start; README+AI evidence; commits by subject: "backend: data model, seed, API, and acceptance tooling", "frontend: React admin console UI", "docs: README, AGENTS.md, AI evidence scaffolding"
