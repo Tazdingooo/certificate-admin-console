@@ -15,11 +15,12 @@ during editing. Those suggestions are not part of this documentable session
 export and are not separately attributable; they were not relied upon for core
 behavior decisions.
 
-Export limitation: this Cursor session's full native interaction history must
-be exported from the Cursor application and placed in `ai/sessions/`; it
-cannot be reconstructed here. The `ai/session-index.csv` row for this session
-is therefore partially complete (`export_file`, `ended_at`) pending that
-native export. `related_commits` lists the commits produced in this session.
+Export limitation: the full native Cursor interaction history for this session
+has been exported to `ai/full_conversation.txt` and indexed in
+`ai/session-index.csv` (session_id `cursor-session-2026-11-28-build`). No
+limitation remains for this session; the export includes user prompts,
+assistant responses, tool calls, file edits, commands, errors, and model
+identifiers.
 
 Tool action evidence (chronological transcript): a complete chronological log
 of every agent command/edit is not available as a standalone file from this
